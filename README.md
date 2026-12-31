@@ -18,9 +18,4 @@ The hero uses a sharp pixel-art aisle image with a slow zoom. A Pause button sto
 
 Language: the EN/ID button in the navigation switches the whole page between English and Indonesian and remembers the choice. Text is written in English in the data files; `i18n.js`, `id-ui.js` and `id-data.js` hold the Indonesian translations. Technical names, tool names and some proper nouns stay in English on purpose. To add a translation, add an `English text: Indonesian text` pair to `id-data.js`.
 
-## Items to verify before publishing
-- miHoYo is labelled "Business Analyst Camp" as requested; the volunteer PDF calls it "Digital Marketing Intern".
-- Group photos show other people; confirm consent.
-- Poppy Playtime is an unofficial fan project; MetaFlow results are synthetic simulation.
-- Project links: check each still opens.
-- No phone number, address, GPA or private email is on the site.
+
